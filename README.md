@@ -1,63 +1,36 @@
 # Jhonata Barbosa
 
-🎓 Estudante de Análise e Desenvolvimento de Sistemas  
-💻 Desenvolvedor Backend em Formação | Python 
+💻 **Desenvolvedor Backend em Formação | Python**
 
-## 🛠️ Tecnologias estudadas
+Quero atuar na área de Tecnologia da Informação e aplicar meus conhecimentos em desenvolvimento de software, programação, banco de dados e tecnologia, contribuindo para o desenvolvimento e a manutenção de sistemas.
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" alt="HTML5"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" alt="CSS3"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" alt="JavaScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" alt="Node.js"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" alt="Java"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" alt="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="40" alt="Django"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" alt="MySQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" alt="GitHub"/>
-</p>
+## 🛠️ Conhecimentos Técnicos
 
-* **Python** — lógica de programação e Programação Orientada a Objetos em estudo
-* **SQL / MySQL** — fundamentos e manipulação de bancos de dados
-* **Django** — estudado durante a formação
-* **HTML5, CSS3 e JavaScript** — conhecimentos adquiridos durante a formação
-* **Node.js e Java** — conhecimentos adquiridos durante a formação
-* **GitHub** — utilização de repositórios e Codespaces
+- **Linguagens de programação:**
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="20" height="20" alt="Python" /> Python
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="20" height="20" alt="JavaScript" /> JavaScript
 
-<h2>🎯 Stack em desenvolvimento</h2>
+- **Desenvolvimento Web:**
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="20" height="20" alt="HTML5" /> HTML
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="20" height="20" alt="CSS3" /> CSS
 
-<p>Atualmente, estou direcionando meus estudos para o desenvolvimento Backend com:</p>
+- **Banco de dados:**
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="20" height="20" alt="MySQL" /> MySQL e fundamentos de banco de dados
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="30" alt="Python"/>
-  <strong>Python</strong>
-</p>
+- **Controle de versão:** GitHub
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="30" alt="FastAPI"/>
-  <strong>FastAPI</strong>
-</p>
+- **Ferramentas:** GitHub Codespaces
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="30" alt="MySQL"/>
-  <strong>MySQL</strong>
-</p>
+- **Outros conhecimentos:** Fundamentos de redes de computadores
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="30" alt="Docker"/>
-  <strong>Docker</strong>
-</p>
+Busco aprimorar meus conhecimentos técnicos, desenvolver projetos práticos e evoluir profissionalmente na área de Tecnologia da Informação.
 
-## 🚀 Projetos
-
-### [Repúblicas MOC](https://github.com/jhonatabarbosa-dev/republicas-moc)
-
-### [Sistema de Gestão de Equipamentos](https://github.com/jhonatabarbosa-dev/Sistema-de-Gest-o-de-Equipamentos)
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/jhonata-barbosa-510043390">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-</p>
+## 🔗 Projetos e LinkedIn
 
 
+
+
+
+<a href="https://www.linkedin.com/in/jhonata-barbosa-510043390" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-Perfil-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+</a>
