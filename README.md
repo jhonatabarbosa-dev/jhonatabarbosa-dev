@@ -25,12 +25,12 @@ Quero atuar na área de Tecnologia da Informação e aplicar meus conhecimentos 
 
 Busco aprimorar meus conhecimentos técnicos, desenvolver projetos práticos e evoluir profissionalmente na área de Tecnologia da Informação.
 
-## 🔗 Projetos e LinkedIn
+## 📂 Projetos
 
-
-
-
+- [Gestor de Equipamentos](https://github.com/jhonatabarbosa-dev/Sistema-de-Gest-o-de-Equipamentos)
+- [Finas](https://github.com/jhonatabarbosa-dev/Finas)
+- [Repúblicas MOC](https://github.com/jhonatabarbosa-dev/republicas-moc)
 
 <a href="https://www.linkedin.com/in/jhonata-barbosa-510043390" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-Perfil-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>
