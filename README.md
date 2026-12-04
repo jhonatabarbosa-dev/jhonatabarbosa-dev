@@ -31,6 +31,10 @@ Busco aprimorar meus conhecimentos técnicos, desenvolver projetos práticos e e
 - [Finas](https://github.com/jhonatabarbosa-dev/Finas)
 - [Repúblicas MOC](https://github.com/jhonatabarbosa-dev/republicas-moc)
 
+---
+
+## 🔗 Contato
+
 <a href="https://www.linkedin.com/in/jhonata-barbosa-510043390" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>
